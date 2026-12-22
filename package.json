@@ -10,7 +10,7 @@
   "packageManager": "pnpm@10.21.0",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build && node --experimental-strip-types tools/preparar-pages.ts",
+    "build": "tsc -b && vite build --base=/LunapataVistaPrevia/ && node --experimental-strip-types tools/preparar-pages.ts",
     "preview": "vite preview",
     "typecheck": "tsc -b"
   },
